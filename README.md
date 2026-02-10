@@ -1,31 +1,91 @@
-# Express.js on Vercel
+# Book API
 
-Basic Express.js + Vercel example that serves html content, JSON data and simulates an api route.
+## Simple Node.js + Express + Mongoose application implementing full CRUD for books with a basic frontend.
 
-## How to Use
+### Project Structure
+book-api/
+│
+├── server.js
+├── package.json
+├── package-lock.json
+├── .env
+├── .gitignore
+│
+├── config/
+│   └── db.js
+│
+├── controllers/
+│   ├── authController.js
+│   ├── bookController.js
+│   └── commentController.js
+│
+├── middleware/
+│   ├── authMiddleware.js
+│   ├── adminMiddleware.js
+│   ├── errorMiddleware.js
+│   └── uploadMiddleware.js
+│
+├── models/
+│   ├── User.js
+│   ├── Book.js
+│   └── Comment.js
+│
+├── routes/
+│   ├── authRoutes.js
+│   ├── bookRoutes.js
+│   └── commentRoutes.js
+│
+├── public/
+│   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   ├── book.html
+│   │
+│   ├── css/
+│   │   └── style.css
+│   │
+│   └── js/
+│       ├── auth.js
+│       ├── books.js
+│       └── book.js
+│
+├── uploads/
+│   └── books/
+│
+└── README.md
 
-You can choose from one of the following two methods to use this repository:
 
-### One-Click Deploy
 
-Deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=vercel-examples):
+### Open the frontend in your browser:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/git/external?repository-url=https://github.com/vercel/examples/tree/main/solutions/express&project-name=express&repository-name=express)
+http://localhost:5000/
 
-### Clone and Deploy
+## API Endpoints
 
-```bash
-git clone https://github.com/vercel/examples/tree/main/solutions/express
-```
+POST	/api/books	Create a new book
 
-Install the Vercel CLI:
+GET	/api/books	Get all books
 
-```bash
-npm i -g vercel
-```
+GET	/api/books/:id	Get a single book by ID
 
-Then run the app at the root of the repository:
+PUT	/api/books/:id	Update a book by ID
 
-```bash
-vercel dev
-```
+DELETE	/api/books/:id	Delete a book by ID
+
+## API Examples 
+ login
+
+<img src="photo_2026-02-10_21-14-15.jpg">
+
+ register
+
+<img src="photo_2026-02-10_21-14-17.jpg">
+
+ main page + create book (only admin) + delete book (only admin)
+
+<img src="photo_2026-02-10_21-14-19.jpg">
+
+ view book
+
+<img src="photo_2026-02-10_21-14-21.jpg">
+
